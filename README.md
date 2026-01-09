@@ -57,4 +57,3 @@ The project uses SQLite as the default database. For production, update the data
 ## License
 
 [Add your license here]
-
